@@ -2,7 +2,7 @@
 
 Ticket AMC-2026-11-25-waco-site-build. Full Waco location site on the AMC main design, built the same way as amc-copperascove-design-preview (including the Nov 25 review: button hover, menu matching the live Waco menu minus Home, scroll-away header, sticky bottom bar on pages with hero buttons, Short Answer stock images on service and condition pages).
 
-Facts are from https://www.waco.anthonychiro.com/ : 5000 W Waco Dr, Waco, TX 76710, (254) 537-1064, Monday to Friday 8:00am to 7:00pm, Saturday 9:00am to 2:00pm, Sunday closed. New patient specials are the three cash-pay offers on the live specials page ($59 / $89 / $89 acupuncture). Google rating on the live site: 4.8 from 993 reviews.
+Facts are from https://www.waco.anthonychiro.com/ : 5000 W Waco Dr, Waco, TX 76710, (254) 537-1064, Monday to Friday 8:00am to 7:00pm, Saturday 9:00am to 2:00pm, Sunday closed. New patient specials are the two cash-pay offers on the live specials page ($59 / $89); the $89 acupuncture special is Killeen and Georgetown East only and was removed from this preview 2026-12-10. Google rating on the live site: 4.8 from 993 reviews.
 
 - noindex,nofollow on every page and robots.txt Disallow: /
 - Forms off. No form actions. No tracking scripts.
