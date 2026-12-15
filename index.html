@@ -112,7 +112,30 @@
   </div>
   <div class="grid">
     <div class="map-embed"><iframe title="Map of Anthony Medical and Chiropractic Center, 5000 W Waco Dr, Waco, TX 76710" src="https://www.google.com/maps?q=Anthony+Medical+%26+Chiropractic+Center+5000+W+Waco+Dr+Waco+TX+76710&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-    <div class="vcard hrs"><h3>Office hours</h3><table class="hours"><tr><td>Monday</td><td>8:00am to 7:00pm</td></tr><tr><td>Tuesday</td><td>8:00am to 7:00pm</td></tr><tr><td>Wednesday</td><td>8:00am to 7:00pm</td></tr><tr><td>Thursday</td><td>8:00am to 7:00pm</td></tr><tr><td>Friday</td><td>8:00am to 7:00pm</td></tr><tr><td>Saturday</td><td>9:00am to 2:00pm</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table></div>
+    <div class="vcard hrs"><h3>Office hours</h3><table class="hours"><tr><td>Monday</td><td>8:00am to 7:00pm</td></tr><tr><td>Tuesday</td><td>8:00am to 7:00pm</td></tr><tr><td>Wednesday</td><td>8:00am to 7:00pm</td></tr><tr><td>Thursday</td><td>8:00am to 7:00pm</td></tr><tr><td>Friday</td><td>8:00am to 7:00pm</td></tr><tr><td>Saturday</td><td>9:00am to 2:00pm</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table>
+<style>
+.amc-book[hidden]{display:none !important}
+.amc-book:not([hidden]){display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.amc-book .btn{width:100%;white-space:normal;text-align:center;line-height:1.25}
+</style>
+<div class="amc-book" data-golive="2026-12-22T06:00:00Z" hidden>
+  <a class="btn btn-primary" data-href="https://clinic.patienthealthcenters.org/book?clinic=ANTHWA26CMTX" rel="noopener" target="_blank">New Patient? Book Online</a>
+  <a class="btn btn-dark" data-href="https://clinic.patienthealthcenters.org/schedule?code=ANTHWA26CMTX" rel="noopener" target="_blank">Existing Patient? Schedule Online</a>
+</div>
+<script>
+(function () {
+  var block = document.querySelector(".amc-book");
+  if (!block) return;
+  var when = Date.parse(block.getAttribute("data-golive") || "");
+  if (!(when > 0) || Date.now() < when) return;
+  var links = block.querySelectorAll("a[data-href]");
+  for (var i = 0; i < links.length; i++) {
+    links[i].setAttribute("href", links[i].getAttribute("data-href"));
+  }
+  block.removeAttribute("hidden");
+})();
+</script>
+</div>
   </div>
   <div class="center"><a class="btn btn-primary" href="special/">See New Patient Specials</a></div>
 </div></section>
